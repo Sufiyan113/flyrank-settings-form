@@ -1,12 +1,17 @@
-import React from 'react';
+import { useState } from 'react';
 import SettingsForm from './components/SettingsForm';
+import AIAssistant from './components/AIAssistant';
 
-function App() {
+export default function App() {
+  const [settings, setSettings] = useState(null);
+
   return (
-    <div className="App">
-      <SettingsForm />
-    </div>
+    <main className="app">
+      <div className="app__container">
+        <SettingsForm onSettingsChange={setSettings} />
+
+        <AIAssistant settings={settings} />
+      </div>
+    </main>
   );
 }
-
-export default App;

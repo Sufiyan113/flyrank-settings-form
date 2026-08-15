@@ -1,0 +1,3 @@
+# Project Brief
+
+AI Settings Assistant solves the problem of settings screens that are purely passive — users have to know what to change and why, with no guidance. It targets any product team that already ships a settings/preferences page and wants it to actively help users configure notifications, appearance, and accessibility well, instead of leaving that entirely to the user's guesswork. This idea was chosen because it's a small, realistic surface that still requires solving the hard parts of a real LLM feature — meaningful prompting, structured output, response validation, and safe fallback behavior — without needing a large product around it to demonstrate that end-to-end.
